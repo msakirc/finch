@@ -7,7 +7,7 @@ name = "finch"
 version = "0.1.0"
 description = "Agent profiles and prompt rubrics kept as YAML data, plus the small API that builds model messages from them."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["prompt-engineering", "prompts", "ai-agents", "llm", "yaml", "kutai"]
 classifiers = [
